@@ -76,7 +76,7 @@ I focus heavily on troubleshooting because that’s what real network jobs requi
 
 ## 📬 Connect with Me
 
-- **LinkedIn:** [Besingi James](https://www.linkedin.com/in/besingi-james-9143b33b5?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **LinkedIn:**[BesingiJames](https://www.linkedin.com/in/besingi-james-9143b33b5?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - **GitHub:** [ njobesnoopy](Your https://github.com/njobesnoopy-star)
 
 ---
